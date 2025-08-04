@@ -59,10 +59,9 @@ public class BankAccount : IBankAccount
     // TASK 4: Step 3 - Add List<Transaction> property to track transactions
     public List<Transaction> Transactions { get; set; } = new List<Transaction>();
 
-    private AddTransaction(string type,double amount, string description, DateTime date, string transactionType,
-        string accountNumber, string customerId)
+    private AddTransaction(int transactionId,string type, double  amount, string description, DateTime date, string source, string accountNumber, string customerId)
     {
-        var  transaction = new Transaction(type, amount, description, date, transactionType, accountNumber, customerId);
+        var  transaction = new Transaction();
         Transactions.Add(transaction);
     }
 

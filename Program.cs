@@ -38,7 +38,7 @@ class Program
         Console.WriteLine("\nTransaction Report:");
         foreach (Transaction transaction in uniqueTransactions)
         {
-            Console.WriteLine($"Transaction ID: {transaction.TransationId},Type: {transaction.Type},Amount: {transaction.Amount:C},Date: {transaction.Date}");
+            Console.WriteLine($"Transaction ID: {transaction.TransactionId},Type: {transaction.Type},Amount: {transaction.Amount:C},Date: {transaction.Date}");
         }
 
         // TASK 1: Step 7 - Display bank and customer information

@@ -37,7 +37,7 @@ public partial class BankCustomer : IBankCustomer
 
         // TASK 3: Step 1 - Initialize the Accounts list in the constructor
         // Placeholder for initializing the Accounts list
-        Accounts = new List<BankAccount>(Transaction); // Temporary scaffolding
+        Accounts = new List<BankAccount>(); // Temporary scaffolding
     }
 
     // TASK 3: Step 2 - Add List<BankAccount> property

@@ -19,7 +19,7 @@ public class Transaction
 
 
     // TASK 5: Step 2 - Add a constructor to initialize transaction details
-    public Transation(string type, double amount, int sourceAccountNumber,
+    public Transaction(int transactionId,string type, double amount, DateTime date,int sourceAccountNumber,
         int? targetAccountNumber = null)
     {
         TransactionId = _nextTransactionId++;
